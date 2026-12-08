@@ -1,0 +1,20 @@
+{
+  "name": "docker_slsa",
+  "package": "docker-slsa",
+  "version": "1.0.0",
+  "title": "مكتبة docker_slsa — مكتبة docker_slsa للغة APL للغة APL",
+  "description": "مكتبة docker_slsa للغة APL. كلمات عربية للغة APL تلف حزمة docker_slsa.",
+  "entry": "docker_slsa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docker-slsa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docker_slsa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docker_slsa"
+}
