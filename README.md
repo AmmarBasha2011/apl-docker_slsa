@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة docker_slsa للغة APL
 
 مكتبة docker_slsa للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docker_slsa`.
